@@ -4,7 +4,7 @@ from langchain_groq import ChatGroq
 
 class GroqLLM:
     def __init__(self,user_contols_input):
-        self.user_controls_input=user_contols_input
+        self.user_controls_input=user_contols_input   #coming from form in streamlit ui, contains all the user selected options and inputs related to LLM configuration
 
     def get_llm_model(self):
         try:
