@@ -35,6 +35,11 @@ The chatbot provides an interactive interface where users can select different L
 - Python
 
 ---
+## Snapshots 
+<img width="1919" height="808" alt="image" src="https://github.com/user-attachments/assets/d9ea5efe-07eb-44a5-979e-ec474d68aabb" />
+
+<img width="522" height="721" alt="image" src="https://github.com/user-attachments/assets/291f5f42-4b65-497e-bf85-48d14cd93d11" />
+
 
 ## 📊 Supported Models
 
